@@ -1,38 +1,140 @@
-# todo-list
+# 📝 Vue 3 Todo List App
 
-This template should help get you started developing with Vue 3 in Vite.
+A simple and clean **Todo List application** built with **Vue 3 (Composition API)**. This project focuses on practicing Vue reactivity, computed properties, watchers, and browser localStorage persistence.
 
-## Recommended IDE Setup
+---
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## ✨ Features
 
-## Recommended Browser Setup
+* ➕ Add new tasks
+* 🚫 Prevent duplicate tasks (case-insensitive)
+* ✅ Mark tasks as done / undone
+* 🗑️ Delete individual tasks
+* 🧹 Delete all tasks
+* 🧹 Delete all completed (done) tasks
+* 📊 Live counter for:
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+  * Total tasks
+  * Completed tasks
+* 💾 Persistent data using **localStorage**
+* 🎨 Simple and responsive UI styled with **Tailwind CSS**
 
-## Customize configuration
+---
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## 🛠️ Built With
 
-## Project Setup
+* **Vue 3** – Composition API
+* **Tailwind CSS** – Styling
+* **JavaScript (ES6+)**
+* **LocalStorage API** – Data persistence
 
-```sh
+---
+
+## 📂 Project Structure
+
+```bash
+src/
+├── App.vue
+├── main.js
+└── assets/
+```
+
+> All logic is handled inside a single Vue component using `<script setup>`.
+
+---
+
+## ⚙️ Core Logic Overview
+
+### State Management
+
+* `tasks`: Stores all todo items
+* `task`: Model for the input field
+* `count`: Total number of tasks
+
+### Computed Properties
+
+* `countDone`: Automatically calculates completed tasks
+
+### Watchers
+
+* Watches the `tasks` array deeply
+* Saves updates to **localStorage** automatically
+
+### Lifecycle
+
+* `onMounted`: Loads saved tasks from localStorage on app startup
+
+---
+
+## 🧠 Validation Rules
+
+* Empty tasks cannot be added
+* Duplicate tasks are prevented (case-insensitive & trimmed)
+* Alerts are shown for invalid actions (e.g., deleting when list is empty)
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/your-username/todo-list-vue.git
+cd todo-list-vue
+```
+
+### 2️⃣ Install Dependencies
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+### 3️⃣ Run the Development Server
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+The app will be available at:
 
-```sh
-npm run build
 ```
+http://localhost:5173
+```
+
+---
+
+## 📸 UI Preview
+
+The UI includes:
+
+* Gradient background
+* Card-based task list
+* Rounded buttons and badges
+* Clear visual indication for completed tasks
+
+---
+
+## 📌 Learning Goals
+
+This project is ideal for:
+
+* Beginners learning **Vue 3 Composition API**
+* Understanding `ref`, `computed`, `watch`, and lifecycle hooks
+* Practicing state persistence with `localStorage`
+* Structuring clean and readable Vue components
+
+---
+
+## 🧑‍💻 Author
+
+**Mohammad Mashaikh**
+
+---
+
+## 📄 License
+
+This project is open-source and available under the **MIT License**.
+
+---
+
+Feel free to fork, improve, and experiment with this project 🚀
