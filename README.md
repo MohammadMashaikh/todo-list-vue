@@ -21,6 +21,15 @@ A simple and clean **Todo List application** built with **Vue 3 (Composition API
 
 ---
 
+
+## 📸 UI Preview
+
+
+![Todo List App Screenshot](image.png)
+
+
+---
+
 ## 🛠️ Built With
 
 * **Vue 3** – Composition API
